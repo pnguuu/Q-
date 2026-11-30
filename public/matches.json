@@ -1,27 +1,6 @@
 {
   "matches": [
     {
-      "id": "1359567",
-      "startTime": "2026-02-18T19:48:17Z",
-      "region": "VCT EMEA",
-      "teamA": {
-        "name": "Twisted Minds Orchid",
-        "shortName": "TMO",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/136929/800px_twisted_minds_2023_allmode.png"
-      },
-      "teamB": {
-        "name": "GIANTX GC",
-        "shortName": "GX GC",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/134521/giant_x_logo.svg.png"
-      },
-      "scoreA": 1,
-      "scoreB": 2,
-      "status": "已结束",
-      "league": "VCT",
-      "format": "BO3",
-      "category": "primary"
-    },
-    {
       "id": "1359569",
       "startTime": "2026-02-19T16:08:55Z",
       "region": "VCT EMEA",
@@ -22632,8 +22611,8 @@
         "logo": "https://cdn-api.pandascore.co/images/team/image/136677/900px_mir_lightmode.png"
       },
       "scoreA": 0,
-      "scoreB": 0,
-      "status": "进行中",
+      "scoreB": 2,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
@@ -23080,6 +23059,48 @@
       "category": "primary"
     },
     {
+      "id": "1844429",
+      "startTime": "2026-12-03T16:00:00Z",
+      "region": "VCT EMEA",
+      "teamA": {
+        "name": "UCAM Esports Club",
+        "shortName": "UCAM",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/129100/ucam_esports_clublogo_square.png"
+      },
+      "teamB": {
+        "name": "Barça eSports",
+        "shortName": "BAR",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134124/bar_253_fa_e_sportslogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1844426",
+      "startTime": "2026-12-03T16:00:00Z",
+      "region": "VCT EMEA",
+      "teamA": {
+        "name": "Eintracht Frankfurt",
+        "shortName": "SGE",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134406/600px_eintracht_frankfurt_allmode.png"
+      },
+      "teamB": {
+        "name": "Mandatory",
+        "shortName": "MDR",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130451/223px_mandatory_2022_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
       "id": "1834586",
       "startTime": "2026-12-03T17:30:00Z",
       "region": "VCT EMEA",
@@ -23092,6 +23113,48 @@
         "name": "TBD",
         "shortName": "TBD",
         "logo": "https://picsum.photos/seed/tbd/64/64"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1844430",
+      "startTime": "2026-12-03T18:30:00Z",
+      "region": "VCT EMEA",
+      "teamA": {
+        "name": "NAVI Junior",
+        "shortName": "NAVI.J",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/138429/85px_natus_vincere_2021_lightmode.png"
+      },
+      "teamB": {
+        "name": "F9 EICAR",
+        "shortName": "F9",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137123/700px_f9_eicar_lightmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1844427",
+      "startTime": "2026-12-03T18:30:00Z",
+      "region": "VCT EMEA",
+      "teamA": {
+        "name": "MIR",
+        "shortName": "MIR",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/136677/900px_mir_lightmode.png"
+      },
+      "teamB": {
+        "name": "CGN Esports",
+        "shortName": "CGN",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130398/121px_cgn_esports_lightmode.png"
       },
       "scoreA": 0,
       "scoreB": 0,
@@ -23164,9 +23227,51 @@
       "category": "primary"
     },
     {
+      "id": "1844428",
+      "startTime": "2026-12-04T16:00:00Z",
+      "region": "VCT EMEA",
+      "teamA": {
+        "name": "TBD",
+        "shortName": "TBD",
+        "logo": "https://picsum.photos/seed/tbd/64/64"
+      },
+      "teamB": {
+        "name": "TBD",
+        "shortName": "TBD",
+        "logo": "https://picsum.photos/seed/tbd/64/64"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VCT",
+      "format": "BO5",
+      "category": "primary"
+    },
+    {
       "id": "1844198",
       "startTime": "2026-12-05T08:00:00Z",
       "region": "VCT PAC",
+      "teamA": {
+        "name": "TBD",
+        "shortName": "TBD",
+        "logo": "https://picsum.photos/seed/tbd/64/64"
+      },
+      "teamB": {
+        "name": "TBD",
+        "shortName": "TBD",
+        "logo": "https://picsum.photos/seed/tbd/64/64"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VCT",
+      "format": "BO5",
+      "category": "primary"
+    },
+    {
+      "id": "1844431",
+      "startTime": "2026-12-05T16:00:00Z",
+      "region": "VCT EMEA",
       "teamA": {
         "name": "TBD",
         "shortName": "TBD",
@@ -23248,6 +23353,6 @@
       "category": "primary"
     }
   ],
-  "lastUpdated": "2026-11-29T19:44:46.039Z",
+  "lastUpdated": "2026-11-30T01:43:10.905Z",
   "source": "PandaScore"
 }
