@@ -1,27 +1,6 @@
 {
   "matches": [
     {
-      "id": "1331876",
-      "startTime": "2026-02-15T07:05:29Z",
-      "region": "VCT PAC",
-      "teamA": {
-        "name": "Rex Regum Qeon",
-        "shortName": "RRQ",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/130638/600px_rex_regum_qeon_allmode.png"
-      },
-      "teamB": {
-        "name": "Paper Rex",
-        "shortName": "PR",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/128917/712px_paper_rex_lightmode.png"
-      },
-      "scoreA": 1,
-      "scoreB": 3,
-      "status": "已结束",
-      "league": "VCT",
-      "format": "BO5",
-      "category": "primary"
-    },
-    {
       "id": "1290814",
       "startTime": "2026-02-15T17:11:56Z",
       "region": "VCT EMEA",
@@ -23052,8 +23031,8 @@
         "logo": "https://cdn-api.pandascore.co/images/team/image/131974/780px_detonatio_n_focus_me_2022_lightmode.png"
       },
       "scoreA": 1,
-      "scoreB": 1,
-      "status": "进行中",
+      "scoreB": 2,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
@@ -23072,16 +23051,16 @@
         "shortName": "VAR",
         "logo": "https://cdn-api.pandascore.co/images/team/image/134426/728px_varrel_lightmode.png"
       },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "进行中",
+      "scoreA": 2,
+      "scoreB": 1,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
       "id": "1846383",
-      "startTime": "2026-12-04T10:00:00Z",
+      "startTime": "2026-12-04T10:16:22Z",
       "region": "VCT PAC",
       "teamA": {
         "name": "LFT",
@@ -23093,100 +23072,16 @@
         "shortName": "FL",
         "logo": "https://cdn-api.pandascore.co/images/team/image/129277/148px_fennel_2021_may_lightmode.png"
       },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
-      "league": "VCT",
-      "format": "BO3",
-      "category": "primary"
-    },
-    {
-      "id": "1844197",
-      "startTime": "2026-12-04T10:00:00Z",
-      "region": "VCT PAC",
-      "teamA": {
-        "name": "Kiwoom DRX",
-        "shortName": "KRX",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/130137/600px_drx_2026_lightmode.png"
-      },
-      "teamB": {
-        "name": "Not Outdone Anywhere",
-        "shortName": "Not",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/139687/78px_not_outdone_anywhere_allmode.png"
-      },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
-      "league": "VCT",
-      "format": "BO3",
-      "category": "primary"
-    },
-    {
-      "id": "1852566",
-      "startTime": "2026-12-04T11:00:00Z",
-      "region": "VCT PAC",
-      "teamA": {
-        "name": "MC3D Esports",
-        "shortName": "MC3",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/139507/150px_mc3_d_esports_allmode.png"
-      },
-      "teamB": {
-        "name": "Frankie's Friends",
-        "shortName": "Fra",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
-      },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
-      "league": "VCT",
-      "format": "BO3",
-      "category": "primary"
-    },
-    {
-      "id": "1852563",
-      "startTime": "2026-12-04T11:00:00Z",
-      "region": "VCT PAC",
-      "teamA": {
-        "name": "Jade Lions",
-        "shortName": "JL",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png"
-      },
-      "teamB": {
-        "name": "VOODOO ESPORTS",
-        "shortName": "VOO",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
-      },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
-      "league": "VCT",
-      "format": "BO3",
-      "category": "primary"
-    },
-    {
-      "id": "1852561",
-      "startTime": "2026-12-04T11:00:00Z",
-      "region": "VCT PAC",
-      "teamA": {
-        "name": "Team MIO",
-        "shortName": "Tea",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/139681/479px_team_mio_allmode.png"
-      },
-      "teamB": {
-        "name": "Fortune Puwa",
-        "shortName": "For",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
-      },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreA": 1,
+      "scoreB": 2,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
       "id": "1852480",
-      "startTime": "2026-12-04T11:00:00Z",
+      "startTime": "2026-12-04T11:00:41Z",
       "region": "VCT PAC",
       "teamA": {
         "name": " OverPowered Youths",
@@ -23198,37 +23093,16 @@
         "shortName": "XOXO",
         "logo": "https://cdn-api.pandascore.co/images/team/image/135018/150px_xoxo_01_lightmode.png"
       },
-      "scoreA": 0,
+      "scoreA": 2,
       "scoreB": 0,
-      "status": "待开始",
-      "league": "VCT",
-      "format": "BO3",
-      "category": "primary"
-    },
-    {
-      "id": "1852478",
-      "startTime": "2026-12-04T11:00:00Z",
-      "region": "VCT PAC",
-      "teamA": {
-        "name": "FREE RR",
-        "shortName": "FRE",
-        "logo": "https://cdn-api.pandascore.co/images/team/image/139707/free_rr_allmode.png"
-      },
-      "teamB": {
-        "name": "Salamander",
-        "shortName": "Sal",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
-      },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
       "id": "1852477",
-      "startTime": "2026-12-04T11:00:00Z",
+      "startTime": "2026-12-04T11:00:47Z",
       "region": "VCT PAC",
       "teamA": {
         "name": "Fourdaboy",
@@ -23241,57 +23115,141 @@
         "logo": "https://cdn-api.pandascore.co/images/team/image/139571/godx_lightmode.png"
       },
       "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreB": 2,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
-      "id": "1852562",
-      "startTime": "2026-12-04T13:00:00Z",
+      "id": "1852563",
+      "startTime": "2026-12-04T11:00:57Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Jade Lions",
+        "shortName": "JL",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png"
       },
       "teamB": {
-        "name": "TBD",
-        "shortName": "TBD",
+        "name": "VOODOO ESPORTS",
+        "shortName": "VOO",
         "logo": "https://picsum.photos/seed/tbd/64/64"
       },
-      "scoreA": 0,
+      "scoreA": 2,
       "scoreB": 0,
-      "status": "待开始",
+      "status": "已结束",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1852566",
+      "startTime": "2026-12-04T11:01:04Z",
+      "region": "VCT PAC",
+      "teamA": {
+        "name": "MC3D Esports",
+        "shortName": "MC3",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139507/150px_mc3_d_esports_allmode.png"
+      },
+      "teamB": {
+        "name": "Frankie's Friends",
+        "shortName": "Fra",
+        "logo": "https://picsum.photos/seed/tbd/64/64"
+      },
+      "scoreA": 1,
+      "scoreB": 2,
+      "status": "已结束",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1852561",
+      "startTime": "2026-12-04T11:01:14Z",
+      "region": "VCT PAC",
+      "teamA": {
+        "name": "Team MIO",
+        "shortName": "Tea",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139681/479px_team_mio_allmode.png"
+      },
+      "teamB": {
+        "name": "Fortune Puwa",
+        "shortName": "For",
+        "logo": "https://picsum.photos/seed/tbd/64/64"
+      },
+      "scoreA": 2,
+      "scoreB": 0,
+      "status": "已结束",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1844197",
+      "startTime": "2026-12-04T11:48:29Z",
+      "region": "VCT PAC",
+      "teamA": {
+        "name": "Kiwoom DRX",
+        "shortName": "KRX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130137/600px_drx_2026_lightmode.png"
+      },
+      "teamB": {
+        "name": "Not Outdone Anywhere",
+        "shortName": "Not",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139687/78px_not_outdone_anywhere_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 2,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
       "id": "1852479",
-      "startTime": "2026-12-04T13:00:00Z",
+      "startTime": "2026-12-04T13:04:44Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
+        "name": "Salamander",
+        "shortName": "Sal",
         "logo": "https://picsum.photos/seed/tbd/64/64"
       },
       "teamB": {
-        "name": "TBD",
-        "shortName": "TBD",
+        "name": "GODX",
+        "shortName": "GOD",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139571/godx_lightmode.png"
+      },
+      "scoreA": 1,
+      "scoreB": 2,
+      "status": "已结束",
+      "league": "VCT",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1852562",
+      "startTime": "2026-12-04T14:12:30Z",
+      "region": "VCT PAC",
+      "teamA": {
+        "name": "Team MIO",
+        "shortName": "Tea",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139681/479px_team_mio_allmode.png"
+      },
+      "teamB": {
+        "name": "Frankie's Friends",
+        "shortName": "Fra",
         "logo": "https://picsum.photos/seed/tbd/64/64"
       },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreA": 2,
+      "scoreB": 1,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
       "id": "1834587",
-      "startTime": "2026-12-04T15:00:00Z",
+      "startTime": "2026-12-04T15:12:01Z",
       "region": "VCT EMEA",
       "teamA": {
         "name": "Eternal Fire",
@@ -23303,16 +23261,16 @@
         "shortName": "PCFIC",
         "logo": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png"
       },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreA": 1,
+      "scoreB": 1,
+      "status": "进行中",
       "league": "VCT",
       "format": "BO5",
       "category": "primary"
     },
     {
       "id": "1844431",
-      "startTime": "2026-12-04T16:00:00Z",
+      "startTime": "2026-12-04T16:06:30Z",
       "region": "VCT EMEA",
       "teamA": {
         "name": "F9 EICAR",
@@ -23325,8 +23283,8 @@
         "logo": "https://cdn-api.pandascore.co/images/team/image/134124/bar_253_fa_e_sportslogo_square.png"
       },
       "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreB": 1,
+      "status": "进行中",
       "league": "VCT",
       "format": "BO5",
       "category": "primary"
@@ -23336,14 +23294,14 @@
       "startTime": "2026-12-05T07:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
+        "name": "VOODOO ESPORTS",
+        "shortName": "VOO",
         "logo": "https://picsum.photos/seed/tbd/64/64"
       },
       "teamB": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Team MIO",
+        "shortName": "Tea",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139681/479px_team_mio_allmode.png"
       },
       "scoreA": 0,
       "scoreB": 0,
@@ -23378,14 +23336,14 @@
       "startTime": "2026-12-05T08:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "XOXO-01",
+        "shortName": "XOXO",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/135018/150px_xoxo_01_lightmode.png"
       },
       "teamB": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "GODX",
+        "shortName": "GOD",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139571/godx_lightmode.png"
       },
       "scoreA": 0,
       "scoreB": 0,
@@ -23399,14 +23357,14 @@
       "startTime": "2026-12-05T08:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "VARREL",
+        "shortName": "VAR",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134426/728px_varrel_lightmode.png"
       },
       "teamB": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Not Outdone Anywhere",
+        "shortName": "Not",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139687/78px_not_outdone_anywhere_allmode.png"
       },
       "scoreA": 0,
       "scoreB": 0,
@@ -23420,9 +23378,9 @@
       "startTime": "2026-12-05T09:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Jade Lions",
+        "shortName": "JL",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png"
       },
       "teamB": {
         "name": "TBD",
@@ -23462,9 +23420,9 @@
       "startTime": "2026-12-05T11:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": " OverPowered Youths",
+        "shortName": "OPY",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139676/101px_over_powered_youths_allmode.png"
       },
       "teamB": {
         "name": "TBD",
@@ -23504,9 +23462,9 @@
       "startTime": "2026-12-06T04:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "DetonatioN FocusMe",
+        "shortName": "DFM",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/131974/780px_detonatio_n_focus_me_2022_lightmode.png"
       },
       "teamB": {
         "name": "TBD",
@@ -23525,9 +23483,9 @@
       "startTime": "2026-12-06T07:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Fennel",
+        "shortName": "FL",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/129277/148px_fennel_2021_may_lightmode.png"
       },
       "teamB": {
         "name": "TBD",
@@ -23546,9 +23504,9 @@
       "startTime": "2026-12-06T08:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Nongshim RedForce",
+        "shortName": "NS",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/132692/nongshim_red_forcelogo_square.png"
       },
       "teamB": {
         "name": "TBD",
@@ -23687,8 +23645,869 @@
       "league": "VCT",
       "format": "BO5",
       "category": "primary"
+    },
+    {
+      "id": "1853478",
+      "startTime": "2027-01-15T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+      },
+      "teamB": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853479",
+      "startTime": "2027-01-15T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "teamB": {
+        "name": "Karmine Corp",
+        "shortName": "KC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853480",
+      "startTime": "2027-01-16T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "teamB": {
+        "name": "Natus Vincere",
+        "shortName": "Navi",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853481",
+      "startTime": "2027-01-16T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "G2 Esports",
+        "shortName": "G2",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+      },
+      "teamB": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853482",
+      "startTime": "2027-01-17T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "teamB": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853483",
+      "startTime": "2027-01-17T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Karmine Corp",
+        "shortName": "KC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+      },
+      "teamB": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853484",
+      "startTime": "2027-01-18T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "teamB": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853485",
+      "startTime": "2027-01-18T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "teamB": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853486",
+      "startTime": "2027-01-21T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "teamB": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853487",
+      "startTime": "2027-01-21T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Natus Vincere",
+        "shortName": "Navi",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+      },
+      "teamB": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853488",
+      "startTime": "2027-01-22T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+      },
+      "teamB": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853489",
+      "startTime": "2027-01-22T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "teamB": {
+        "name": "Karmine Corp",
+        "shortName": "KC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853490",
+      "startTime": "2027-01-23T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "teamB": {
+        "name": "G2 Esports",
+        "shortName": "G2",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853491",
+      "startTime": "2027-01-23T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "teamB": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853492",
+      "startTime": "2027-01-24T13:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "teamB": {
+        "name": "Natus Vincere",
+        "shortName": "Navi",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853493",
+      "startTime": "2027-01-24T15:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "teamB": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853494",
+      "startTime": "2027-01-24T17:30:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "teamB": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853495",
+      "startTime": "2027-01-25T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "G2 Esports",
+        "shortName": "G2",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+      },
+      "teamB": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853496",
+      "startTime": "2027-01-25T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Karmine Corp",
+        "shortName": "KC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+      },
+      "teamB": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853497",
+      "startTime": "2027-01-28T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+      },
+      "teamB": {
+        "name": "G2 Esports",
+        "shortName": "G2",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853498",
+      "startTime": "2027-01-28T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "teamB": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853499",
+      "startTime": "2027-01-29T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "teamB": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853500",
+      "startTime": "2027-01-29T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "teamB": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853501",
+      "startTime": "2027-01-30T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "teamB": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853502",
+      "startTime": "2027-01-30T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Natus Vincere",
+        "shortName": "Navi",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+      },
+      "teamB": {
+        "name": "Karmine Corp",
+        "shortName": "KC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853503",
+      "startTime": "2027-01-31T13:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "teamB": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853504",
+      "startTime": "2027-01-31T15:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "teamB": {
+        "name": "Natus Vincere",
+        "shortName": "Navi",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853505",
+      "startTime": "2027-01-31T17:30:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "G2 Esports",
+        "shortName": "G2",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+      },
+      "teamB": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853506",
+      "startTime": "2027-02-01T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "teamB": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853507",
+      "startTime": "2027-02-01T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Karmine Corp",
+        "shortName": "KC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+      },
+      "teamB": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853508",
+      "startTime": "2027-02-04T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "teamB": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853509",
+      "startTime": "2027-02-04T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "teamB": {
+        "name": "Natus Vincere",
+        "shortName": "Navi",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853510",
+      "startTime": "2027-02-05T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+      },
+      "teamB": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853511",
+      "startTime": "2027-02-05T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "G2 Esports",
+        "shortName": "G2",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+      },
+      "teamB": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853512",
+      "startTime": "2027-02-06T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "teamB": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853513",
+      "startTime": "2027-02-06T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "teamB": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853514",
+      "startTime": "2027-02-07T13:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "SK Gaming",
+        "shortName": "SK",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/395/600px-SK_Gaminglogo_square.png"
+      },
+      "teamB": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/115/team_vitalitylogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853515",
+      "startTime": "2027-02-07T15:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "GIANTX",
+        "shortName": "GX",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134068/giant_x_logo.svg.png"
+      },
+      "teamB": {
+        "name": "Fnatic",
+        "shortName": "FNC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/394/220px_fnaticlogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853516",
+      "startTime": "2027-02-07T17:30:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Movistar KOI",
+        "shortName": "MKOI",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/126536/movistar_ko_ilogo_square.png"
+      },
+      "teamB": {
+        "name": "G2 Esports",
+        "shortName": "G2",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/88/g2-esports.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853517",
+      "startTime": "2027-02-08T16:00:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Karmine Corp",
+        "shortName": "KC",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/134078/karmine_corplogo_square.png"
+      },
+      "teamB": {
+        "name": "Shifters",
+        "shortName": "SHFT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137726/600px_shifters_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
+    },
+    {
+      "id": "1853518",
+      "startTime": "2027-02-08T18:15:00Z",
+      "region": "LEC",
+      "teamA": {
+        "name": "Natus Vincere",
+        "shortName": "Navi",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/137057/natus_vincerelogo_square.png"
+      },
+      "teamB": {
+        "name": "Team Heretics",
+        "shortName": "TH",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130105/team_hereticslogo_square.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "LEC",
+      "format": "BO3",
+      "category": "primary"
     }
   ],
-  "lastUpdated": "2026-12-04T08:47:57.829Z",
+  "lastUpdated": "2026-12-04T17:34:59.282Z",
   "source": "PandaScore"
 }
