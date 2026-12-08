@@ -23480,7 +23480,7 @@
     },
     {
       "id": "1856027",
-      "startTime": "2026-12-08T06:00:00Z",
+      "startTime": "2026-12-08T06:05:47Z",
       "region": "VCT PAC",
       "teamA": {
         "name": "Fancy United",
@@ -23492,16 +23492,16 @@
         "shortName": "M&M",
         "logo": "https://picsum.photos/seed/tbd/64/64"
       },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreA": 2,
+      "scoreB": 1,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
       "id": "1856028",
-      "startTime": "2026-12-08T08:00:00Z",
+      "startTime": "2026-12-08T09:05:01Z",
       "region": "VCT PAC",
       "teamA": {
         "name": "Jade Lions",
@@ -23513,16 +23513,16 @@
         "shortName": "SPE",
         "logo": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png"
       },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreA": 2,
+      "scoreB": 1,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
     },
     {
       "id": "1856029",
-      "startTime": "2026-12-08T10:00:00Z",
+      "startTime": "2026-12-08T12:10:49Z",
       "region": "VCT PAC",
       "teamA": {
         "name": "Xipto Esports",
@@ -23534,9 +23534,9 @@
         "shortName": "OAS",
         "logo": "https://cdn-api.pandascore.co/images/team/image/129397/oasis_gaming_2021_allmode.png"
       },
-      "scoreA": 0,
-      "scoreB": 0,
-      "status": "待开始",
+      "scoreA": 2,
+      "scoreB": 1,
+      "status": "已结束",
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
@@ -23546,14 +23546,14 @@
       "startTime": "2026-12-09T06:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Fancy United",
+        "shortName": "FCY",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/130482/600px_fancy_united_esports_2022_allmode.png"
       },
       "teamB": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Jade Lions",
+        "shortName": "JL",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png"
       },
       "scoreA": 0,
       "scoreB": 0,
@@ -23588,14 +23588,14 @@
       "startTime": "2026-12-09T10:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
+        "name": "M&M",
+        "shortName": "M&M",
         "logo": "https://picsum.photos/seed/tbd/64/64"
       },
       "teamB": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Sharper Esport",
+        "shortName": "SPE",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png"
       },
       "scoreA": 0,
       "scoreB": 0,
@@ -23626,13 +23626,34 @@
       "category": "primary"
     },
     {
+      "id": "1858253",
+      "startTime": "2026-12-10T09:00:00Z",
+      "region": "VCT PAC",
+      "teamA": {
+        "name": "Leviatán Esports",
+        "shortName": "LEV",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/128990/600px_leviatan_full_allmode.png"
+      },
+      "teamB": {
+        "name": "Trace Esports",
+        "shortName": "TE",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/133380/trace_esports_2023_allmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VALORANT Radiant International Invitational",
+      "format": "BO5",
+      "category": "cn_extended"
+    },
+    {
       "id": "1856035",
       "startTime": "2026-12-10T10:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Oasis Gaming",
+        "shortName": "OAS",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/129397/oasis_gaming_2021_allmode.png"
       },
       "teamB": {
         "name": "TBD",
@@ -23672,9 +23693,9 @@
       "startTime": "2026-12-11T08:00:00Z",
       "region": "VCT PAC",
       "teamA": {
-        "name": "TBD",
-        "shortName": "TBD",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "name": "Xipto Esports",
+        "shortName": "XE",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/135281/1029px_xipto_esports_2025_allmode.png"
       },
       "teamB": {
         "name": "TBD",
@@ -23708,6 +23729,27 @@
       "league": "VCT",
       "format": "BO3",
       "category": "primary"
+    },
+    {
+      "id": "1858254",
+      "startTime": "2026-12-11T09:00:00Z",
+      "region": "VCT PAC",
+      "teamA": {
+        "name": "All Gamers",
+        "shortName": "AG",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/128974/all_gamers_full_allmode.png"
+      },
+      "teamB": {
+        "name": "Team Vitality",
+        "shortName": "VIT",
+        "logo": "https://cdn-api.pandascore.co/images/team/image/128796/600px_team_vitality_2023_darkmode.png"
+      },
+      "scoreA": 0,
+      "scoreB": 0,
+      "status": "待开始",
+      "league": "VALORANT Radiant International Invitational",
+      "format": "BO5",
+      "category": "cn_extended"
     },
     {
       "id": "1856036",
@@ -24655,6 +24697,6 @@
       "category": "primary"
     }
   ],
-  "lastUpdated": "2026-12-08T03:54:15.084Z",
+  "lastUpdated": "2026-12-08T15:02:46.861Z",
   "source": "PandaScore"
 }
