@@ -20025,7 +20025,7 @@
       "teamB": {
         "name": "MeatZn",
         "shortName": "Mea",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139553/383px_meat_zn_allmode.png"
       },
       "scoreA": 0,
       "scoreB": 2,
@@ -20613,7 +20613,7 @@
       "teamB": {
         "name": "MeatZn",
         "shortName": "Mea",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139553/383px_meat_zn_allmode.png"
       },
       "scoreA": 2,
       "scoreB": 0,
@@ -20839,7 +20839,7 @@
       "teamA": {
         "name": "MeatZn",
         "shortName": "Mea",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139553/383px_meat_zn_allmode.png"
       },
       "teamB": {
         "name": "Finishers",
@@ -21264,7 +21264,7 @@
       "teamB": {
         "name": "MeatZn",
         "shortName": "Mea",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139553/383px_meat_zn_allmode.png"
       },
       "scoreA": 2,
       "scoreB": 3,
@@ -23490,7 +23490,7 @@
       "teamB": {
         "name": "MeatZn",
         "shortName": "Mea",
-        "logo": "https://picsum.photos/seed/tbd/64/64"
+        "logo": "https://cdn-api.pandascore.co/images/team/image/139553/383px_meat_zn_allmode.png"
       },
       "scoreA": 0,
       "scoreB": 0,
@@ -24529,6 +24529,6 @@
       "category": "primary"
     }
   ],
-  "lastUpdated": "2026-12-15T12:20:21.442Z",
+  "lastUpdated": "2026-12-16T06:13:42.183Z",
   "source": "PandaScore"
 }
